@@ -1,0 +1,6 @@
+tr:nth-child(odd){
+    background-color: blueviolet;
+}
+tr:nth-child(even){
+    background-color: magenta;
+}

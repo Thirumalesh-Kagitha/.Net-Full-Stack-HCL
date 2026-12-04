@@ -1,0 +1,193 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Course Information</title>
+
+    <style>
+
+        /* Universal Selector */
+        * {
+            font-family: Arial, sans-serif;
+            box-sizing: border-box;
+        }
+
+        /* Element Selector */
+        p {
+            color: darkblue;
+        }
+
+        /* ID Selector */
+        #heading {
+            color: white;
+            background-color: navy;
+            text-align: center;
+            padding: 15px;
+        }
+
+        /* Class Selector */
+        .course {
+            color: green;
+            font-weight: bold;
+        }
+
+        /* Grouping Selector */
+        h1, p {
+            margin-bottom: 15px;
+        }
+
+        /* Descendant Selector */
+        div p {
+            background-color: #e6f2ff;
+        }
+
+        /* Child Selector */
+        div > p {
+            padding: 8px;
+        }
+
+        /* Adjacent Sibling Selector */
+        h2 + p {
+            color: red;
+        }
+
+        /* General Sibling Selector */
+        h2 ~ p {
+            font-style: italic;
+        }
+
+        /* Attribute Selector */
+        input[type="text"] {
+            border: 2px solid blue;
+            padding: 8px;
+        }
+
+        /* Hover */
+        button:hover {
+            background-color: green;
+            color: white;
+        }
+
+        /* Focus */
+        input:focus {
+            background-color: lightyellow;
+        }
+
+        /* First Child */
+        li:first-child {
+            color: red;
+        }
+
+        /* Last Child */
+        li:last-child {
+            color: green;
+        }
+
+        /* Nth Child */
+        li:nth-child(2) {
+            background-color: lightblue;
+        }
+
+        /* First Letter */
+        .description::first-letter {
+            font-size: 30px;
+            color: red;
+        }
+
+        /* First Line */
+        .description::first-line {
+            font-weight: bold;
+        }
+
+        /* Before */
+        h2::before {
+            content: "★ ";
+            color: orange;
+        }
+
+        /* After */
+        h2::after {
+            content: " ✓";
+            color: green;
+        }
+
+        a:hover {
+            color: red;
+        }
+
+        .container {
+            background-color: #f2f2f2;
+            padding: 20px;
+            margin: 20px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1 id="heading">Course Information</h1>
+
+    <div class="container">
+
+        <h2>About Courses</h2>
+
+        <p class="description">
+            Our college provides various technical courses
+            to improve student programming skills.
+        </p>
+
+        <p>
+            Students can learn practical and theoretical concepts.
+        </p>
+
+        <h2>Available Courses</h2>
+
+        <ul>
+            <li class="course">Java Programming</li>
+            <li class="course">Python Programming</li>
+            <li class="course">Web Development</li>
+            <li class="course">Database Management</li>
+        </ul>
+
+        <h2>Student Details</h2>
+
+        <p>Name: Thirumalesh</p>
+        <p>Department: Information Technology</p>
+        <p>Year: Final Year</p>
+
+        <h2>Student Registration</h2>
+
+        <form>
+            <label>Student Name:</label><br><br>
+            <input type="text" placeholder="Enter your name">
+            <br><br>
+
+            <label>Email:</label><br><br>
+            <input type="email" placeholder="Enter email">
+            <br><br>
+
+            <label>Select Course:</label><br><br>
+
+            <select>
+                <option>Java</option>
+                <option>Python</option>
+                <option>Web Development</option>
+            </select>
+
+            <br><br>
+
+            <button type="submit">Register</button>
+            <button type="reset">Reset</button>
+        </form>
+
+        <h2>Useful Links</h2>
+
+        <a href="https://www.w3schools.com">
+            Learn Web Development
+        </a>
+
+    </div>
+
+</body>
+</html>

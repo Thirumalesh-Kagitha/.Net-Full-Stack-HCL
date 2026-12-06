@@ -1,0 +1,78 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Image Gallery</title>
+
+    <style>
+        .parent {
+            display: flex;
+            justify-content: space-between;
+            border: 2px;
+            
+            gap: 20px;
+            padding: 20px;
+            background-color: lightgray;
+        }
+
+        .child {
+            flex: 1;
+            padding: 15px;
+            background-color: white;
+            text-align: center;
+            border: 1px solid black;
+        }
+
+        .child img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+
+        .child p {
+            font-size: 16px;
+            padding: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1 style="text-align:center;">Image Gallery</h1>
+
+    <!-- Parent Tag -->
+    <div class="parent">
+
+        <!-- Child 1 -->
+        <div class="child">
+            <img src="https://picsum.photos/id/1015/400/250">
+            <p>Beautiful Mountain took from the internet</p>
+        </div>
+
+        <!-- Child 2 -->
+        <div class="child">
+            <img src="https://picsum.photos/id/1018/400/250">
+            <p>Green Forest took from the internet</p>
+        </div>
+
+        <!-- Child 3 -->
+        <div class="child">
+            <img src="https://picsum.photos/id/1020/400/250">
+            <p>Beautiful Nature took from the internet</p>
+        </div>
+
+        <!-- Child 4 -->
+        <div class="child">
+            <img src="https://picsum.photos/id/1024/400/250">
+            <audio controls>
+        <source src="https://www.w3schools.com/html/horse.mp3"
+                type="audio/mpeg">
+        Your browser does not support audio.
+    </audio>
+            <p>Wildlife took from the internet</p>
+        </div>
+
+    </div>
+
+</body>
+</html>

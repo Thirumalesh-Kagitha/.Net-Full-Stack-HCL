@@ -1,0 +1,184 @@
+
+/* =========================
+   REGISTER PAGE
+========================= */
+
+.register-page {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.register-container {
+    background-color: white;
+    width: 350px;
+    padding: 35px;
+    text-align: center;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+}
+
+.register-container h2 {
+    color: #764ba2;
+    margin-bottom: 25px;
+}
+
+.register-container input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+.register-container button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 15px;
+    background-color: #764ba2;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.register-container button:hover {
+    background-color: #5a3685;
+}
+
+
+/* =========================
+   LOGIN PAGE
+========================= */
+
+.login-page {
+    background: linear-gradient(135deg, #43cea2, #185a9d);
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.login-container {
+    background-color: white;
+    width: 350px;
+    padding: 35px;
+    text-align: center;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+}
+
+.login-container h2 {
+    color: #185a9d;
+    margin-bottom: 25px;
+}
+
+.login-container input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+.login-container button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 15px;
+    background-color: #185a9d;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.login-container button:hover {
+    background-color: #0d3d70;
+}
+
+
+/* =========================
+   HOME PAGE
+========================= */
+
+.home-page {
+    background: linear-gradient(135deg, #ff9966, #ff5e62);
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.home-container {
+    background-color: white;
+    width: 400px;
+    padding: 40px;
+    text-align: center;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+}
+
+.home-container h1 {
+    color: #ff5e62;
+    font-size: 32px;
+}
+
+.home-container h2 {
+    color: #333;
+    margin: 20px 0;
+}
+
+.home-container p {
+    color: #666;
+    margin-bottom: 25px;
+}
+
+.home-container button {
+    width: 100%;
+    padding: 12px;
+    background-color: #ff5e62;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.home-container button:hover {
+    background-color: #d93c40;
+}
+
+
+/* =========================
+   COMMON LINK STYLING
+========================= */
+
+.register-container a,
+.login-container a {
+    color: #007bff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.register-container a:hover,
+.login-container a:hover {
+    text-decoration: underline;
+}
+
+
+/* INPUT FOCUS EFFECT */
+
+.register-container input:focus,
+.login-container input:focus {
+    outline: none;
+    border: 2px solid #667eea;
+}

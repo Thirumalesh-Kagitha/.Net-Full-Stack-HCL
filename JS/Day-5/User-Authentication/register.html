@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Create Account</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/register.js" defer></script>
+</head>
+<body>
+  <main class="page">
+    <section class="card">
+      <div class="brand">USER<span>HUB</span></div>
+      <h1 id="pageTitle" onmouseenter="showTitleHint()" onmouseleave="hideTitleHint()">Create your account</h1>
+      <p class="subtitle" id="titleHint">Register to get started.</p>
+
+      <form id="registerForm" novalidate>
+        <label for="fullName">Full Name</label>
+        <input id="fullName" type="text" placeholder="Enter your full name" autocomplete="name">
+
+        <label for="username">Username</label>
+        <input id="username" type="text" placeholder="Choose a username" autocomplete="username">
+
+        <label for="email">Email</label>
+        <input id="email" type="email" placeholder="Enter your email" autocomplete="email">
+
+        <label for="password">Password</label>
+        <input id="password" type="password" placeholder="Create a password" autocomplete="new-password">
+
+        <label for="confirmPassword">Confirm Password</label>
+        <input id="confirmPassword" type="password" placeholder="Re-enter your password" autocomplete="new-password">
+
+        <p id="passwordHint" class="small-hint">Use at least 6 characters.</p>
+        <div id="message" class="message" role="status" aria-live="polite"></div>
+        <button type="submit" class="primary-btn">Register</button>
+      </form>
+
+      <p class="footer-text">Already registered? <a href="login.html">Log in</a></p>
+      <button type="button" id="removeAccountBtn" class="text-btn">Remove saved demo account</button>
+    </section>
+  </main>
+</body>
+</html>

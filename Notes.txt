@@ -1066,3 +1066,216 @@ tsconfig.json :
             2. checking user authentication
             3. validating data
             4. defining routes/ components in angular
+
+
+ Types: 
+        1. class Decorators: 
+            -> A class Decorators is used to modify or provide additional information about the class
+
+        Syntax: 
+            function functionName(){
+
+            }
+
+            @functionName
+            class ClassName{
+
+            }
+
+        2. Method Decorators: 
+            ->A method Decorator add functionality to a class method 
+        Syntax: 
+            function functionName(){
+
+            }
+
+            
+            class ClassName{
+
+                @functionName
+                methodName(){
+
+                }
+
+            }
+    3. property Decorator: 
+        ->property decorator is used to observe or add metadata to a class property
+        Syntax: 
+
+            function functionName(){
+
+            }
+
+            class ClassName{
+                @functionName
+                variableName:<dataType>
+
+                methodName(){
+
+                }
+            }
+
+    4. Decorator Factory :
+        -> decorator factory is a function that return a decorator.
+        -> it allows us to pass parameters to decorator
+        Syntax:
+            function functionName (parameters...){
+            }
+            @functionName(values..)
+            class ClassName{
+            }
+
+Js math functions:
+====================
+
+    1. Math.sqrt()
+    2. Math.random()
+    3. Math.cbrt()
+    4. Math.floor()
+    5. Math.ceil()
+    6. Math.round()
+    7. Math.pow()
+    8. Math.max()
+    9. Math.min()
+    10. Math.abs()
+
+
+Js Date Functions:
+===================
+
+    1. date is a inbuilt object class
+
+
+JS Time Functions:
+===================
+    1. setInterval()
+        -> setInterval is the higher order function that will execute infinite times for every set of interval time
+
+        syntax:
+            setInterval(function, time)
+
+    2. setTimeOut()
+        -> setInterval is the higher order function that it will execute once after some delay of Time
+        Syntax:
+            setTimeout(function, delay) 
+
+
+String inbuilt Functions:
+==========================
+     1. toString()
+     2. chartAt()
+     3. splice()
+     4. subString()
+     5. concat()
+     7. replace()
+     8. replaceAll()
+     9. split()
+     10. indexOf()
+     11. lastIndexOf()
+     12. slice()
+
+
+
+
+
+Angular
+==============
+
+ -> angular js is the opensource frontend framework used to design web applications 
+ -> it is build by google in the year 2009 but it released in the year 2010
+ -> Angular js will support component based
+ -> we will maintain the packages with the help of npm commands
+  -> Angular js is introduced in the 2010
+  -> Angular is introduced in the year 2016
+ -> latest version using is angular 22
+
+ Angular Js                                           Angular 
+ -------------                                        -----------
+
+ -> for angular js we are using the javascript        ->in angular we are using type script
+    for varient 
+ -> it follows MVC architecture                       -> it follows component based architecture
+ -> in angula js it supports 2way databinding           -> it supports static nd dynamic binding
+
+Why we need Angular JS
+----------------------
+-> Develop dynamic and interactive UI's 
+-> Using angular will supports to create reusable UI components
+-> We can build large scale interprenuer applications using Angular
+-> If you want to communicate client to server through REST Api's we required Angular Js
+-> to build single page applications we required angular-> improve code maintainability with typeScript
+-> Support reactive programming 
+
+Built in features
+------------------
+-> Routing and client side navigation
+-> Http communication
+-> Dependency injection
+-> State management via signals
+
+Single Page Application
+------------------------
+-> A pangle page application is a a web appliaction that initially load a single HTML document and dynaically updtaes its 
+   content without reloading the entire webpage during client-side navigation.
+-> whenever users changing (dynamic) some thing, entire page will not get refreshed or reload
+   instead of reloadi g entire page 
+
+
+Steps to install and setup Angular App:
+--------------------------------------
+1. download and install node.js above 21 version
+2. install angular in CLI by pasing or by entering command
+      "npm install -g @angular/cli"
+3. To verify the angular enter command in Cmd 
+      "ng version"
+4. create angular new project using 
+      "ng new projectName"
+5. To run the Angular app using commands
+      "ng serve" or "npm start" or "ng s"
+
+
+Angular Project Folder Section:
+--------------------------------
+File / Folder       Purpose
+--------------     -----------
+node_modules        Installed dependencies
+public              Static files and images
+app.ts              Root component and business logic
+app.html            Root component HTML template
+app.css             Component-level styling
+app.spec.ts         Unit testing
+app.config.ts       Application-level configuration and providers
+app.routes.ts       Routing configuration
+index.html          Main HTML document
+main.ts             Application entry position
+style.css           Global CSS
+angular.json        Angular workspace configuration
+package.json        Dependencies and Scripts
+package-lock.json   Exact dependency versions
+tsconfig.json       TypeScript compiler configuration
+
+
+Components in angular
+----------------------
+-> components are the smallest UI blocks
+-> components are reusable in nature
+-> In angular we will declare class components using "@component" decorator
+-> @componentd\ decorator is the parameterized 
+        @component({
+            imports:[],
+            exports:[],
+            selectors:"",
+            styleUrl:"",
+            templateUrl:",
+            style:{},
+            template:"",
+            standalone:boolean
+        })
+-> In Angular using CLI we can generate component commands 
+       "ng generate component componentName"
+                   or
+       " ng g c componentName"
+-> components consists .ts
+                       .html
+                       .css
+                       .spec.ts

@@ -1,0 +1,15 @@
+.home {
+  text-align: center;
+  padding: 60px 20px;
+  min-height: 250px;
+}
+
+h2 {
+  color: #2563eb;
+  font-size: 30px;
+}
+
+p {
+  font-size: 18px;
+  color: #555;
+}

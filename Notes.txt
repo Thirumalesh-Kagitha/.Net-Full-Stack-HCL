@@ -1,0 +1,1068 @@
+Web Application : 
+-----------------
+    ->Any Application that will be run browser is called as Web Application 
+
+    Types:
+        1. Static Web Applications: 
+            ->Any Web Applications doesn't have functionalities is called as static web Applications 
+            ->To Build Static web Application required only HTML and CSS 
+
+        2. Dynamic Web Applications: 
+            ->Any Web Applications having functionalities is called as Dynamic web Applications 
+            ->To Build Dynamic web Application required HTML ,CSS and Javascript 
+           
+
+
+Web page: 
+---------
+    ->HTML document is called as web page 
+
+Web Site : 
+----------
+    ->Collection of web pages is called website
+
+Web Server : 
+------------
+    ->Collection of web sites is called web server 
+
+
+HTML: 
+-----
+    ->HTML stands for "hyper text markup language used to build structure of the web pages 
+    ->HTML contains series of Elements 
+    ->HTML introduced "tim berence lie " in the year  1991
+    ->latest version is HTML-5 
+
+
+HTML Boiler plate : 
+-------------------
+
+HTML Elements : 
+---------------
+    ->Both Opening tag , closing tag and content together is called as  Elements 
+    Ex:     <h1>  HELLO   </h1> , <body> lorem </body>
+
+    Types: 
+        1. Block level Elements
+            ->Any Elements which consumes entire width of the browser 
+            ->Ex: 
+                All heading , semantic tags,<p></p> , <div></div> , <li></li> , <tr> </tr> ..etc 
+
+
+        2. Inline level Elements
+            ->Any Elements which consumes only content width of the browser
+            Ex: all formatting tags ,<span></span> , <label></label> <a> </a> ..etc 
+
+
+
+Tags : 
+------
+     ->tags are predefine words which are inclosed with both opening and closing angular brackets
+     Types:
+        1. paired tags
+            Ex: 
+                1. heading tags 
+                2. formatting tags 
+                        i. <b></b>                  ->font bold 
+                        ii. <strong></strong>       ->font bold  :HTML-5
+                        iii. <i></i>                ->font italic
+                        iv. <em></em>               ->font italic  :HTML-5
+                        v. <sub></sub>              ->subscript 
+                        vi. <sup></sup>             ->super script 
+                        vii. <mark></mark>          ->highlight the text 
+                        viii. <center></center>     ->to align text(content ) center 
+                        x. <marque></marque>        ->to scroll the content 
+
+
+                3. other tags :  <p></p> ,<div></div> ,<span></span> , <nav></nav> , <header></header> ,<head></head> ..etc 
+        2. unpaired tags/self closing tags 
+                Ex:  <meta> , <link> , <input/> ,<col/> , <hr/> , <br/> 
+
+
+
+
+
+Attribute : 
+---------
+    ->Attribute are nothing but additional information given to the tag 
+    ->Attribute are always in opening 
+    ->most of the Attribute in key and  value pair
+
+
+
+    <marque></marque>  Attribute 
+        1. behavior : scroll , alternate , slide 
+        2. direction : left , right , up, down 
+        3. scrollamount : numbers 
+        4. bgcolor 
+        5. height 
+        6. width 
+
+
+
+List Tags: 
+-----------
+    1. ordered list 
+        -> <ol></ol> represent order list 
+        -> <ol></ol> contains <li></li> (list item) tags 
+
+        order list Attribute : 
+        ----------------------
+            1. type : a, A, 1, i, I 
+            2. start : numbers 
+            3. reversed 
+
+
+
+    2. unordered list 
+        -> <ul></ul> represent order list 
+        -> <ul></ul> contains <li></li> (list item) tags 
+
+        unordered list Attribute : 
+        ----------------------
+            1. type : none , disc, circle, square 
+          
+    3. description list/ definition list
+            ->  <dl></dl>
+            ->  <dt></dt>
+            ->  <dd></dd> 
+
+
+    4. nested list 
+
+
+
+tables : 
+---------
+    -> Table tags 
+        1. <table></table>
+        2. <tr></tr>      
+        3. <th></th>
+        4. <td></td>
+        5. <thead></thead> 
+        6. <tbody></tbody>
+        7. <tfoot></tfoot>
+        8. <colgroup></colgroup>
+        9. <col/>
+
+        table Attributes : 
+            1. border 
+            2. cellpadding 
+            3. cellspacing
+
+
+Forms in HTML : 
+---------------
+    -> Forms are used to collect user information digitally 
+    Form tags : 
+    ----------
+        1. <form></form>
+        2. <fieldset></fieldset>
+        3. <legend></legend>
+        4. <label></label>
+        5. <input/>
+        6. <select></select>            ->used to display dropdown options 
+        7. <textarea></textarea>        ->used to display flexible input box to collect text
+        8. <button></button>
+
+
+Input Type values : 
+------------------
+    1. text 
+    2. password
+    3. email 
+    4. tel 
+    5. number 
+    6. file 
+    7. color 
+    8. button 
+    9. date 
+    10. datetime-local 
+    12. week 
+    13. month 
+    14. url 
+    15. search 
+    16. submit 
+    17. reset 
+    18. radio 
+    19. range 
+    20. checkbox
+    21. image
+
+
+Input Attributes: 
+-----------------
+    1. type 
+    2. required 
+    3. value 
+    4. pattern 
+    5. placeholder
+    6. minlength
+    7. maxlength
+    8. min 
+    9. max 
+    10. accept 
+    11. src 
+    12. height 
+    13. width 
+    14. name 
+    
+
+
+Media Tags : 
+------------
+    ->Media are used display video , audio and embed youtube videos , websites , google maps in web page 
+
+    Media tags Like : 
+    ------------------
+        1.img (image): 
+            ->used to display images in page 
+            image tag Attributes: 
+            --------------------
+                1. src      ->src will take image address[path] a value (absolute path , relative path)
+
+                2. alt 
+                3. height
+                4. width 
+                5. style 
+
+
+    2. video :
+        ->video Attributes 
+            1. src  
+            2. controls 
+            3. height
+            4. width
+            5. loop
+            6. autoplay
+            7. muted 
+
+
+    3.audio :
+
+        ->audio Attributes 
+            1. src  
+            2. controls 
+            3. loop
+            4. autoplay
+            5. muted 
+
+
+    4.iframe :
+
+
+
+
+https://github.com/ashokm0603/.Net-Full-Stack-Classes.git
+        
+
+
+
+03-12-2026:
+=============
+
+Semantic tags : 
+---------------
+    -> Semantic tags are used to build structure of the web page
+    -> This tags are introduced in HTML 5 version 
+    -> Using Semantic web we can increase SEO(search engin optimization) to web site  
+    ->Semantic Tags are Like : 
+        1. <header></header>
+        2. <footer></footer>
+        3. <nav></nav>
+        4. <main></main>
+        5. <section></section>
+        6. <aside></aside>
+        7. <article></article>
+        9. <details></details>
+        10. <figure></figure>
+        11. <strong></strong>
+        12. <em></em> ..etc
+CSS: 
+-----
+
+
+Color Values : 
+--------------
+        1. color name 
+        2. rgb(red, green, blue) 
+        3. rgba(red, green , blue , alpha)
+        4. hsl(hue, saturation, lightness)
+        5. hsla(hue, saturation, lightness, alpha)
+        6. hexa-code 
+        
+
+
+text Properties : 
+------------------
+    1. text colorings Properties
+        1. color : 
+        2. text-shadow : x y alpha colorValue;
+
+        3. background-image: url() , linear-gradient() , radial-gradient(), conic-gradient()
+        4. color:transparent 
+        5. webkit-background-clip: text
+
+ 
+    2. text alignments Properties
+        1. text-align: center , left , right , end, start , justify
+        2. letter-spacing: px 
+        3. work-spacing: px 
+        4. line-height: number/ px 
+        5. text-indent: px 
+        6. direction: rtl , ltr 
+        7. unicode-bidi: bidi-override;
+
+
+    3. text transform Properties
+        1. text-transform : uppercase , lowercase , capitalize 
+
+    4. text decoration Properties 
+        1. text-decoration-line: underline , overline , line-through
+        2. text-decoration-style: none , solid , double , dotted , dashed, wavy
+        3. text-decoration-thickness: px 
+        4. text-decoration-color : 
+
+        short-hand-form 
+            text-decoration: 
+
+04-12-2026:
+===========
+
+    5. text overflow Properties 
+        1. overflow : visible , scroll , auto , hidden 
+        2. overflow-x :visible , scroll , auto , hidden 
+        3. overflow-y :visible , scroll , auto , hidden 
+        
+    6. font Properties
+        1. font-style : normal , italic , oblique 
+        2. font-weight :lighter, bolder , bold , 100 ,200 ,300 -- 900
+        3. font-size: 
+        4. font-family:   
+
+
+CSS Box Model: 
+--------------
+    -> CSS Box Model contains 
+        1. content 
+        2. padding
+            ->the space between content and border 
+            ->padding Properties : 
+                1. padding-left 
+                2. padding-right 
+                3. padding-bottom
+                4. padding-top
+
+                short-hand-form
+                 5. padding:  
+        3. border 
+            ->the space between padding and margin 
+            ->border Properties : 
+                1. border-style 
+                2. border-color 
+                3. border-width 
+
+                short-hand-form:
+                 4. border: width style color ; 
+
+                 5. border-right: width style color  
+                 6. border-left: width style color  
+                 7. border-bottom :width style color 
+                 8. border-top :width style color 
+
+            border-radius Properties: 
+            --------------------------
+                1. border-top-left-radius
+                2. border-top-right-radius
+                3. border-bottom-left-radius
+                4. border-bottom-right-radius
+
+                short-hand-form:
+                border-radius: 
+
+            box-shadow: x y alpha color ;
+
+        4. margin 
+            ->the space between border and outline of the browser  
+            ->margin Properties : 
+                1. margin-left 
+                2. margin-right 
+                3. margin-bottom
+                4. margin-top
+
+                short-hand-form
+                 5. margin:  
+
+
+background Properties: 
+-----------------------
+    1. background-color 
+    2. background-image 
+    3. background-position : center , right , left , top right , top center , top right  ,bottom right , bottom center , bottom right   
+    4. background-repeat : repeat , no-repeat , repeat-x , repeat-y 
+    
+    5. background-attachment : scroll , fixed 
+    6. background-size :cover , contains , px 
+
+
+
+display Properties : 
+---------------------
+    ->  display:  none , block , flex, grid , inline , inline-flex 
+
+
+    1. flex Properties 
+            1. display: flex 
+            2. flex-warp : no-warp , warp , warp-reverse 
+            3. flex-direction : column , column-reverse , row , row-reverse
+            4. justify-content : center , start , left , right , end , space-evenly , space-between , space-around 
+            5. align-items :  center , baseline , end 
+
+            child elements flex Properties: 
+                1. flex-grow 
+                2. flex-shrink 
+                3. flex 
+                
+    2. grid Properties
+        1. display:grid 
+        2. grid-template-columns: 
+        3. grid-template-rows: 
+        4. row-gap 
+        5. column-gap 
+
+        child elements grid Properties: 
+            1. grid-column-start 
+            2. grid-column-end 
+            3. grid-row-start 
+            4. grid-row-end 
+
+
+
+transform Properties: 
+---------------------
+    1. transform : 
+            i.  translate(px,px) 
+            ii.  translateX(px) 
+            iii.  translateY(px) 
+            iv.  scale(number,number) 
+            v.  scaleX(number) 
+            vi.  scaleY(number) 
+            vii.  skew(deg,deg) 
+            viii.  skewX(deg) 
+            X.  skewY(deg) 
+            xi.  rotate(deg,deg) 
+            Xii.  rotateX(deg) 
+            Xiii.  rotateY(deg) 
+
+
+Animations : 
+------------
+    ->Animations are used to apply stylings effect with stages 
+    ->Animations are introduced in CSS 3 version 
+    ->Animations will work only when it contains animation-duration 
+    ->We can declare animation using "@keyframes "
+
+    Animation Properties: 
+        1. animation-name:
+        2. animation-duration: s , ms 
+        3. animation-iteration-count: number , infinite 
+        4. animation-timing-function: ease , ease-in , ease-out , linear , ease-in-out
+        5. animation-delay; s, ms 
+
+        short-hand-form : 
+            animation: 
+
+
+Position Properties: 
+---------------------
+    1. position : static , relative , absolute , fixed , sticky
+    2. top 
+    3. bottom 
+    4. right
+    5. left
+
+
+Responsive Web Design (using media queries):
+-----------------------------------------
+"@media screen "
+
+
+
+
+https://meet.google.com/hof-skqv-udo
+
+05-12-2026
+===========
+
+Javascript : 
+------------
+    -> Javascript is the Scripting language as well as programming language
+
+    ->Javascript is the dynamically typed 
+    ->Javascript having only single callStack 
+    
+Uses : 
+------
+    ->Using Javascript We can build dynamic web Applications 
+    ->We can achieve DOM(document object model) functionalities
+    ->We can manipulate HTML and CSS 
+    ->Using JS we can fetch data from server(API's) / we can send data to server
+
+history : 
+----------
+    -> Javascript is developed by "brenden eich" in the year 1995 
+    ->mocha ->live script -> javascript ->netscape(browser company)->ECMA (1996)->new features ->release new version in 1996 (ES1) [ECMA Script] 
+
+
+implementations : 
+-----------------
+    1. inline javascript
+    2. internal javascript
+    3. external javascript
+
+Tokens : 
+--------
+    ->Tokens are the smallest units in Javascript 
+    Types : 
+        1. Identifiers
+            ->Identifiers names given to the code 
+            ->In the place Identifiers we can't use keywords
+            Ex: 
+            variable names ,class names , function names
+
+        2. keywords 
+            ->keywords are predefine words which having its own meaning 
+            ->In Js total 66 keywords are present 
+            Ex: extends , var , let , const , function , if , for , while , else , 
+            assert , abstract , boolean , break , byte , class , case , continue , do , double , delete , enum , final , finally , float , goto , import , impotent, instanceof , in , of, void , int , super , this , try , throws , throw , volatile , public, protected , package ..etc 
+
+        3. literals
+            ->literals are the values given in Js code 
+            Types: 
+                1. String literals
+                2. numeric literals
+                3. boolean literals
+        4. operators 
+            ->operators are the symbols used to perform some operations on operands 
+            Ex1: 10+20
+            Ex2: 10++
+            Ex3: true?"true Condition":"false condition
+            Types : 
+                1.Athematic operators(+,-,/,*, %, **)
+                2.login operators (&& ,||, !)
+                3.assignment operators(=,+=,-=,/=,*=,%=)
+                4.bitwise operators (&,|,^) 
+                5.relational operators(<,>,<=,>=,==,===,!=)
+                6.shift operators(<<,>>)
+                7. unary operators(++,--)
+                8. ternary operators(condition?expr1:expr2)
+
+
+        5. separators
+            ->separators are used to separate the given code 
+            Ex: [] ,{},<> ,"", '' , , ,. ,:, ; ,()..etc 
+
+        6. comments 
+            ->comments used to add description to code or committing code 
+            Types: 
+                1. Single line comments -> //
+                2. Multi Line comments  -> /*  
+                                            ------
+                                            ------ */
+
+Variables: 
+----------
+    ->Variables are named memory location used to store data/values and can change N no. of times during  execution
+
+    operations on Variables : 
+    -----------------------
+    1. variable declaration
+        ->defining or naming a variable is called variable declaration
+        Syntax: 
+            variable_keyword variable_name;
+
+        Ex: 
+            let role;
+
+    2. variable initialization
+        ->assigning/storing a values to the variable
+        Syntax: 
+            variable_name=literals(values)
+        Ex: 
+            role="senior developer"
+
+        Ex2: let phonNo="9874561230"
+
+        
+
+    3. variable utilization  
+        ->using/accessing/print a variable is called as utilization
+        Ex: 
+            console.log(role);
+            console.log(phoneNo);
+
+
+    4. variable Re-declaration
+
+    5. variable Re-Initialization 
+
+way to declare variables in Js : 
+---------------------------------
+    1. let 
+        ->let variables acts like a block scop we can access let variables within the block
+        ->declaration and initialization of let in same or different line possible 
+        ->let variable re-initialization is possible but re-declaration not possible
+        ->we can  not hoist let variable
+
+
+
+hoisting in JS :
+---------------
+    ->utilization variables/functions before  declaration 
+
+
+    2. var 
+        ->var variables acts like a global scop we can access var variables within script
+        ->var variable present in windows object 
+        ->declaration and initialization of var in same or different line possible 
+        ->var variable re-initialization and re-declaration possible
+        ->we can  hoist var variable
+        
+
+    3. const 
+        ->const variables acts like a block scop we can access const variables within block
+        ->const variables are final can not update values
+        ->declaration and initialization of const in same position but different line is not possible 
+        ->const variable re-initialization and re-declaration not possible
+        ->we can not hoist const variable
+
+DataTypes: 
+----------
+    ->DataTypes represent the what of data we are storing on variables 
+
+    Types: 
+        1. Primitive DataTypes
+            1.number 
+            2.string 
+            3.boolean
+            4.undefine 
+            5.null 
+            6.bigint
+            7.symbol 
+
+        2. Non-Primitive DataTypes
+            1.Arrays 
+                ->
+                    1. literal way 
+                    2. using Array Constructor
+
+                Array Inbuilt Functions : 
+                ------------------------
+                    Ex: present in JAVASCRIPT/Arrays.html file 
+
+07-12-2026:
+============
+    1. map() 
+    2. filter() 
+        ->filter is the higher order built function present in Array class used to filter the array elements
+
+    3. reduce()
+        ->reduce is the higher order built function present in Array class used to return single output
+
+
+
+originalPrices=[450,20,45,30,65]
+1. add 150rs for each prices in originalPrices  
+    output: [600,170,195,180,215]
+2. filter the mapped prices where the prices are greater than 50rs and less than 450rs
+    output: [170,195,180,215]
+3. do total sum of filtered prices 
+    output : 760
+
+
+
+2.function:
+------------ 
+    ->function are block of statement that will get execute when ever it is called 
+    note: 
+     1.using functions we can achieve code reusability
+     2.also web increase the code readability
+
+javascript function types: 
+--------------------------
+    1. Anonymous function 
+    2. normal function/named function
+    3. functional expression
+    4. first class function
+    5. immediate invoking function[IIF]/ self calling function
+    6. Arrow function [ES-6]
+        ->arrow function is the ES6 features introduced to reduce the syntax of the function
+        ->we can not hoist the arrow function
+
+    7. Nested function
+        ->function  having one or more is called as Nested function
+
+    8. Higher order function
+        ->Any Functions that will accept another functions as a parameters 
+
+    9. callback function
+        ->Any functions which will pass a value to higher order function
+
+
+    10. generator function 
+
+
+3.object
+----------
+    object real entities used to store data in form of key and value format 
+
+    Syntax: 
+        {
+            key1:value1, 
+            key2:value2,
+            key3:value3, ...
+        }
+
+    Object Inbuilt functions: 
+    ----------------------
+        1. Object.keys()
+        2. Object.values()
+        3. Object.entries()
+        4. Object.seal()
+        5. Object.isSealed()
+        6. Object.freeze() 
+        7. Object.isFrozen()
+
+
+JSON(javascript object notation): 
+---------------------------------
+    -> Json is similar Javascript Object 
+    -> Used with file extensions ,In API's 
+    -> also used to store data in mongodb in document formate(document having JSON/BSON data)
+
+    Inbuilt Functions : 
+    -----------------
+        1. JSON.stringify()
+        2. JSON.parse() ->string object to JSON data 
+
+
+
+BOM(Browser Object Model): 
+--------------------------
+    ->Each and every browsers contains predefine inbuilt BOM 
+    ->BOM contains inbuilt windows Object
+
+Windows Object: 
+---------------
+    ->Windows object is predefine global inbuilt object 
+    ->It contains lot of functions and objects 
+
+
+DOM (document Object Model)
+===========================
+    ->Dom is predefine inbuilt object present in windows 
+    ->using DOM we can Manipulate HTML and CSS 
+    ->build Dynamic pages using DOM 
+
+    Types: 
+        1. DOM Methods 
+        2. DOM Selectors 
+        3. DOM Events 
+            click events , key events , mouse Events , form events , play events ...etc 
+
+            3 ways : 
+                1. attribute way 
+                2. property way 
+                3. using addEventListener
+
+08-12-2026:
+============
+
+Browser Storages : 
+-------------------
+    1. localStorage (Permanent Storage) 
+        i.localStorage.setItem(key , value) 
+        ii.localStorage.getItem(key)
+        iii.localStorage.removeItem(key)
+        iv. localStorage.clear()
+    2. sessionStorage (temporary Storage) 
+        i.sessionStorage.setItem(key , value) 
+        ii.sessionStorage.getItem(key)
+        iii.sessionStorage.removeItem(key)
+        iv. sessionStorage.clear() 
+
+
+
+Promise : 
+---------
+    -> then() and catch()
+
+    ->Promise consists 3 states/stages 
+        1. pending state
+        2. fullfil/resolve state 
+        3. reject state 
+
+
+fetch API data using fetch()
+----------------------------
+
+
+
+
+
+Error handling:
+----------------
+    -> 
+
+    1. try
+    2. catch() 
+    3. finally
+
+
+
+import and export modules in JS : 
+---------------------------------
+    1. require("folderName/fileName") -> commonJS 
+    2. import {functionName/variableName} from "folderName/fileName" ->moduleJS
+    3. module.exports ={} ->commonJS
+    4. export default functionName/variableName ->moduleJS
+
+
+
+
+
+
+TypeScript : 
+------------
+
+
+
+DataTypes : 
+----------
+    1. number 
+    2. string 
+    3. object 
+    4. boolean
+    5. Arrays 
+    6. interface Type 
+    7. Class Type 
+    8. null 
+    9. unknown 
+    10. undefine 
+
+    11. unions (|)
+    12. intersections(&)
+
+
+       variable:Array<T>
+
+
+OOPS : 
+-----
+
+class : 
+-------
+    ->class is blue print or template used to create object 
+    ->class contains 3 members
+        1. data members/variables
+        2. functional members/methods 
+        3. Constructor
+
+1. data members/variables: 
+    ->data members are named memory location used to store data 
+
+    Syntax: variable:dataType=values;
+
+2. functional members/methods 
+    ->block of statements which get execute when ever it is called 
+        1. static methods 
+        2. non-static methods 
+
+3. Constructor: 
+    ->Constructor is spacial member of the used to initialize variable
+    ->Constructor will get execute automatically when we create object 
+    ->Constructor is always non-static 
+    ->In JS/TS we will declare Constructor using "constructor()" keyword
+
+
+09/12/2026 : 
+============
+
+Inheritance/IS-A relationship
+-----------------------------
+    ->acquiring/ inherit Properties from one class to another class is called as a Inheritance 
+    ->using "extends" keyword we can single class Properties to subclass
+            1. class -> class       : extends
+            2. interface->class     : implements 
+            3. interface->interface : extends 
+            4. class-> interface is  not possible  
+
+    Types  : 
+        1. single Inheritance 
+            ->single subclass inheriting/acquiring Properties from only one super class 
+            ->Class Diagram
+
+
+
+        2. multiLevel Inheritance
+        3. multiple Inheritance
+        4. Hybrid Inheritance
+        5. Hierarchical Inheritance
+
+Reference Variable: 
+
+
+1. class 
+2. interface 
+3. enum 
+4. decorator 
+
+
+
+method Overloading : 
+--------------------
+    ->developing a multiple methods with the same but variation in the arguments list 
+    ->variation in the arguments means 
+        1. variation in the length of the arguments
+        2. variation in the order of accordance 
+        3. variation in dataTypes 
+
+
+method OverRiding: 
+---------------------
+    ->developing a method in subclass with the same name and signature as in superClass but different implementations in subclass 
+    ->without Inheritance/IS-A relationship we can perform method OverRiding
+    ->In case of Method OverRiding we will overRidden implementations
+
+Note: 
+    ->When ever we want to add new features to existing System 
+
+Method Hiding: 
+--------------
+    ->In case of method OverRiding subclass implementations Hiding SuperClass Properties 
+
+
+polymorphism: 
+--------------
+    -> An Object showing different behaviors throughout it's life cycle 
+    ->poly means many , morphisom means forms 
+
+
+    Run Time polymorphism : 
+    ------------    --------
+        ->method declaration will get bended to its definition during run time based on Object creation
+        ->Run Time polymorphism is also called as dynamic bending
+        Ex: Method OverRiding
+
+
+        
+10-12-2026
+============
+    Compile Time polymorphism: 
+    -------------------------
+        ->method declaration will get bended to its definition during Compile time based on arguments passing while calling time 
+        ->CompileTime polymorphism is also called as static bending
+
+
+abstract method: 
+----------------
+    ->Any method having only method declaration without method body is called abstract method 
+    ->In class contains abstract methods without implementations we need to declare that method as with "abstract" keyword 
+    ->abstract methods are always non-static
+
+
+abstract Class: 
+--------------
+    ->Any Class contains abstract methods that class need to declare with "abstract" keyword 
+                or 
+    ->Any class contains abstract methods that class is called as a abstract class
+    ->we can not create Object for abstract class 
+
+    abstract class contains: 
+        1. abstract methods 
+        2. normal method (concrete methods)
+        3. data members/variables 
+        4. constructor
+
+Access Specifiers : 
+------------------
+    1. public -> we can access public members within the class , outside the class and outside the module 
+    2. private ->we can access private members only within the class 
+    3. protected ->we can access protected members within the class , outside the class and outside the module with IS-a relationship
+
+Encapsulation : 
+----------------
+
+
+
+
+Generics: 
+---------
+    ->Generics allow us to create reusable components , functions , class that work with different data types while maintaining type safe 
+
+    without Generics: 
+    --------------------
+        function addition(a:number):number{
+            return numberValue;
+        }
+        addition(10)
+
+    with Generics: 
+    --------------------
+        function addition<T>(a:T):number{
+            log(a);
+            return NumberValue;
+        }
+        addition<string>("HELLO")
+        addition<number>(50)
+
+
+Namespace In TypeScript:
+------------------------
+    ->used to organize related variables , functions , classes , interfaces into a single logical group
+    ->It helps to avoid naming conflicts and marks code more organized and reusable
+
+    ->using "namespace" keyword we can declare 
+    Ex: College management application 
+            1. students 
+            2. teachers 
+            3. subjects ..etc 
+
+
+Modules in TypeScript:
+-----------------------
+    -> module in TypeScript is a file that contains related variables, Functions, classes or interfaces
+    ->we can share data file to another file 
+        1. import ->using import we can import data from another file 
+        2. export ->used to export data to another file 
+
+    steps: 
+    -----
+        1. create folder open in Cmd and enter "npm init -y"
+        2. install TypeScript using command "npm install typescript --save-dev"
+        3. initialize typescript using "npx tsc --init" 
+        4. Compile "npx tsc"
+
+
+tsconfig.json :
+--------------
+
+    "rootDir": "./src",
+    "outDir": "./dist",
+    "esModuleInterop": true,
+    "skipDefaultLibCheck": true,
+    "target": "es2020",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "verbatimModuleSyntax": false,
+
+
+    Decorators:
+    ==================
+        -> Decorators are the special functions used to add the extra functionalities or modify behavior of the class or method or properties without changing its origin code
+        -> Decoratorsare indented with symbol " @ "
+        -> Real-time applications :
+            1. logging user activities
+            2. checking user authentication
+            3. validating data
+            4. defining routes/ components in angular

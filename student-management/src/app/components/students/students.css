@@ -1,0 +1,25 @@
+.container {
+  padding: 40px;
+  text-align: center;
+}
+
+.filters {
+  margin: 20px;
+}
+
+.filters a {
+  background: #2563eb;
+  color: white;
+  padding: 10px 20px;
+  margin: 10px;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+.student-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+  margin-top: 30px;
+}

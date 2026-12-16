@@ -1,0 +1,17 @@
+.home {
+  text-align: center;
+  padding: 100px 20px;
+  background: #eff6ff;
+}
+
+h1 {
+  color: #1e3a8a;
+}
+
+button {
+  background: #2563eb;
+  color: white;
+  padding: 12px 25px;
+  border: none;
+  cursor: pointer;
+}

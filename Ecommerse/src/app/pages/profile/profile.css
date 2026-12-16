@@ -1,0 +1,36 @@
+.container {
+  display: flex;
+  /* margin: 20px 0px; */
+  /* justify-content: space-between; */
+  align-items: baseline;
+  height: 100vh;
+}
+
+ol {
+  list-style: none;
+  height: 100vh;
+  line-height: 2;
+  /* display: flex;
+  justify-content: space-evenly;
+  flex-direction: column; */
+  align-items: center;
+}
+
+ol > li:last-child{
+  margin: 260px 0px;
+}
+ol > li {
+  margin: 20px 0px;
+  border-radius: 10px;
+  width: 100px;
+  text-align: center;
+  background-image: linear-gradient(powderblue, white);
+}
+a {
+  text-decoration: none;
+}
+
+.container > div:first-child {
+  background-color: palevioletred;
+  width: 190px;
+}

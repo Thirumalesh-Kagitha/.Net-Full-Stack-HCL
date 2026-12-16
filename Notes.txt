@@ -1192,10 +1192,10 @@ Angular
  Angular Js                                           Angular 
  -------------                                        -----------
 
- -> for angular js we are using the javascript        ->in angular we are using type script
+ -> for angular js we are using the javascript        -> in angular we are using type script
     for varient 
  -> it follows MVC architecture                       -> it follows component based architecture
- -> in angula js it supports 2way databinding           -> it supports static nd dynamic binding
+ -> in angula js it supports 2way databinding         -> it supports static nd dynamic binding
 
 Why we need Angular JS
 ----------------------
@@ -1203,7 +1203,8 @@ Why we need Angular JS
 -> Using angular will supports to create reusable UI components
 -> We can build large scale interprenuer applications using Angular
 -> If you want to communicate client to server through REST Api's we required Angular Js
--> to build single page applications we required angular-> improve code maintainability with typeScript
+-> to build single page applications we required angular
+-> improve code maintainability with typeScript
 -> Support reactive programming 
 
 Built in features
@@ -1279,3 +1280,253 @@ Components in angular
                        .html
                        .css
                        .spec.ts
+
+
+-> Anhular Execution flow:
+--------------------------
+ng serve -> index.html -> main.ts -> app.html + app.css -> Browser
+
+
+component linking and reuse :
+------------------------------
+    -> generate required components and import another component .ts file
+    -> and link all omported classes in "imports" in @component decorator
+    -> call take selector value in generated component .ts file and use that in required component in .html file
+
+login component:
+----------------
+ login.ts:
+
+        @component{(
+            imports:[],
+            selectror:"app-login',
+            styleUrl:"./login.css",
+            templateUrl:"./login.html",
+
+        )}
+        export class Login{
+
+        }
+
+    login.html:
+        <h1>Welcome to Login</h1>
+
+    login.css:
+        h1{
+            color: green,
+            text
+        }
+
+app component
+--------------
+app.ts:
+
+    import {Login} from "./login/login"
+    @component({
+        imports:[],
+        selectror:"app-component',
+        styleUrl:"./app.css",
+        templateUrl:"./app.html",
+    })
+
+    export class App{}
+
+
+app.html:
+
+    <h1>This is App component</h1>
+    <app-login></app-login>
+
+
+Routers in Angular:
+--------------------
+-> Routers is a mechanism in in Angular used to navigat from one component to the another component witrhout reloading an page
+-> It(Angular) will support Inbuilt Routers
+-> Angular provides the "@angular/router" package to implement routing in single page appliaction(SPA)
+
+url:
+    https://www.google.com/user/421
+              or
+    https://www.google.com/users?city='bengalore'&&age=25
+
+Important Routing Concepts:
+---------------------------
+    1. routes                -> collection of route configuration
+    2. Router                -> Service used for programmtic navigation
+    3. RouterLink            -> navigate b/w routes using the HTML
+    4. RouterOutlet          -> display the matched component
+    5. ActivatedRoute        -> Access route parameters and query parameters
+    6. RouteLinkActive       -> Applies CSS classes to active links
+    7. ProvideRouter()       -> Configures routing in standalone Application
+    8. RouterModule          -> Configures routing in NgModule-based applications
+
+
+Types of routes in angular:
+---------------------------
+    1. basic/static routing
+        -> Navigatin to a component based on router path
+    2. parameterized/dynamic routing
+        -> Used to pass dynamic values through URL path
+        Ex: 
+            get product details based on ProductId
+
+            route declaration syntax:
+                {path:"product/:id",component=ComponentClassName}
+
+            Ex:  {path:"product/:id",component=Product}
+
+            url:  http://localhost:4200/product/1
+
+            -> To get params in requored component
+                    inject(ActivatedRoute)
+                    paramsId = route.snapshot.paramsMap.get('id')
+
+
+    3. query parameter routing
+
+        -> query parameter routings are using filtering data based on query values in URL
+            Ex: get productDetails based on min and max prices
+
+
+
+
+            Ex: {path:"product", component=Product}
+
+            <a RouterLink="/product" [queryParams]={
+                minPrice=1000,
+                maxPrice=20000,
+                category="electronic devices"
+            }></a> 
+
+
+    4. redirected routing
+
+        -> automatically redirects the user from one route to another route
+
+        Ex: export const routes:Routes = [
+            {path:"",redirectTo:"login",pathMatche:'full'},
+            {path:"login,component:Login}
+        ]
+        Note: pathMathch: 'full' ensures that the redirect occurs only when the entire path matches the empty path
+
+
+    5. wild card routing
+
+        -> Used to handle invalid or undefined URL's path
+
+        Ex: app.route.ts
+
+            {path:"**",component: NotFound}
+
+
+    6. protected routing
+
+        -> protected route are used to restrict access to specific pages based on authentication or authorization or condition 
+        -> In angular protected routes are implemented using Route Gaurds
+
+        -> In angular to generate gaurds using CLI  
+            "ng gaurd gaurdname"
+            Ex: 
+            "ng gaurd gourds/user-auth"
+
+
+            -> "ng g c components/unauthorized"
+            -> "ng g c components/not-found"
+        Types of Route Gaurds:
+        ----------------------
+            1. CanActivate       -> controls the access to a route
+            2. CanActivateChild  -> Controls access to the child routes
+            3. CanDeactivate     -> Controls whether a user can leave a route
+            4. CanMatch          -> Controls whether a route can be matched
+            5. CanLoad           -> Controls Lazy loading of modules
+
+
+
+    7. nested routing
+
+        -> Used to display child components inside a parent component
+        -> Ex:
+            Profile -> Settings, priacy and security, theme
+
+            https://localhost:4200/profile/settings
+            https://localhost:4200/profile/privacy
+            https://localhost:4200/profile/theme
+
+            Product -> edit, delete, update
+
+            https://localhost:4200/product/edit
+            https://localhost:4200/product/delete
+            https://localhost:4200/product/update
+
+
+        Syntax:
+        ----------
+            app.route.ts
+
+                {path:"profile",
+                childern:[
+                    {path:"settings",component:Settings},
+                    {path:"privacy",component:Privacy},
+                    {path:"theme",component:Theme},
+                ]
+            }
+
+Directives:
+------------
+
+    -> Directives is the special class that is used to change the appearance, behaviour, or structure of the HTML DOM elements
+    -> Angular uses the @Directive() decorator to define custom Directives
+    -> Directives are allows developers to extend HTML functionality by adding, removing HTML elements or adding, remove stylings
+
+Types of Directives:
+-------------------
+    1. Component    -> own template (@component)
+    2. Structural   -> DOM structure(*nglf)
+    3. Attribute    -> Appearance
+
+    1. Component Directives :
+    -------------------------
+        -> Component is a special type of directive that contains its own template(.html), stylings(.css) and Business logic(.ts)
+
+            Ex: 
+                import {Component} from "@angular/core"
+                @Component({
+                    selector: "app-home",
+                    template:"<h1>THIS IS HOME PAGE</h1>",
+
+
+                })
+
+            Ex2: 
+            app.html:
+                <div>Hello {{name}}</div>
+
+            app.css:
+                div{color:green}
+            
+            app.ts:
+                @Component({
+                    selector: 'app-root',
+                    templateUrl: './app.html',
+                    styleUrl: './app.css'
+                })
+    
+
+    2. Structural Directives:
+    -------------------------
+        -> Structural directives are used to add, remove or repeat elements in the DOM dynamically
+
+        1. traditional structural directives :
+            -> generally traditional Structural directives are indicated "*"
+            i. *ngIf
+            ii. *ngFor
+            iii. *ngSwitch  ->  *ngCase, *ngDefault
+
+        2. modern Structural Directives :
+            -> This modern structural directives are introduced in angular 17+
+            i. @if()
+            ii. @else
+            iii. @for()
+            iv. @Switch
+            v. @case
+            vi. @default

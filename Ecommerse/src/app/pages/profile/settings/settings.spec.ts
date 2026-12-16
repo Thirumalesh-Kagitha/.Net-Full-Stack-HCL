@@ -1,17 +1,17 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 
-import { Count } from './count';
+import { Settings } from './settings';
 
-describe('Count', () => {
-  let component: Count;
-  let fixture: ComponentFixture<Count>;
+describe('Settings', () => {
+  let component: Settings;
+  let fixture: ComponentFixture<Settings>;
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [Count],
+      imports: [Settings],
     }).compileComponents();
 
-    fixture = TestBed.createComponent(Count);
+    fixture = TestBed.createComponent(Settings);
     component = fixture.componentInstance;
     await fixture.whenStable();
   });

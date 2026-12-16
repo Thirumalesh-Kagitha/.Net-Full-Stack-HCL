@@ -1,13 +1,12 @@
 import { Component, signal } from '@angular/core';
+import { RouterLink, RouterOutlet } from '@angular/router';
 
 @Component({
-  selector: 'app-root',
-  imports: [],
+  imports: [RouterLink, RouterOutlet],
+  selector: 'main-component',
+  styleUrl: './app.css',
   templateUrl: './app.html',
-  styleUrl: './app.css'
 })
 export class App {
-  protected readonly title = signal('Ecommerse');
+  protected readonly title = signal('ecommerce');
 }
-
-

@@ -1,0 +1,77 @@
+
+<div class="container">
+
+  <h2 class="text-primary mb-4">
+    Welcome, {{ employee?.name }}!
+  </h2>
+
+  <div class="card shadow mb-4">
+
+    <div class="card-header bg-primary text-white">
+      <h4>My Profile</h4>
+    </div>
+
+    <div class="card-body" *ngIf="employee">
+
+      <p><strong>Name:</strong> {{ employee.name }}</p>
+      <p><strong>Email:</strong> {{ employee.email }}</p>
+      <p><strong>Department:</strong> {{ employee.department }}</p>
+      <p><strong>Designation:</strong> {{ employee.designation }}</p>
+      <p><strong>Phone:</strong> {{ employee.phone }}</p>
+
+    </div>
+
+  </div>
+
+  <h3 class="mb-3">Assigned Tasks</h3>
+
+  <div class="row">
+
+    <div class="col-md-4 mb-3"
+         *ngFor="let task of tasks">
+
+      <div class="card shadow h-100">
+
+        <div class="card-body">
+
+          <h5>{{ task.title }}</h5>
+
+          <p>{{ task.description }}</p>
+
+          <strong>Status:</strong>
+
+          <div [ngSwitch]="task.status" class="mt-2">
+
+            <span
+              *ngSwitchCase="'Pending'"
+              class="badge bg-warning text-dark">
+              Pending
+            </span>
+
+            <span
+              *ngSwitchCase="'In Progress'"
+              class="badge bg-primary">
+              In Progress
+            </span>
+
+            <span
+              *ngSwitchCase="'Completed'"
+              class="badge bg-success">
+              Completed
+            </span>
+
+            <span *ngSwitchDefault class="badge bg-secondary">
+              Unknown
+            </span>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>

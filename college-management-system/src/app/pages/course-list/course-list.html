@@ -1,0 +1,76 @@
+ <!-- <div [ngClass]="{
+  isUser:role=='user',
+  isAdmin:role=='admin',
+  titleStyling:true
+ }" -->
+
+
+
+
+
+
+<h1 class=" text-center fw-bold fst-italic my-4">Course List</h1>
+<div class="container p-5">
+
+<table class="table">
+  <thead>
+      <tr>
+        <th class="bg-primary text-light border border-danger text-center">CourseID</th>
+        <th class="bg-primary text-light border border-danger text-center">CourseName</th>
+        <th class="bg-primary text-light border border-danger text-center">CourseDuration</th>
+        <th class="bg-primary text-light border border-danger text-center">StartDate</th>
+        <th class="bg-primary text-light border border-danger text-center">EndDate</th>
+        <th class="bg-primary text-light border border-danger text-center">Description</th>
+        <th class="bg-primary text-light border border-danger text-center">CourseFees</th>
+        <th class="bg-primary text-light border border-danger text-center">Action</th>
+      </tr>
+    </thead>
+
+    <tbody>
+            @for(index of allCourses;track index){
+              <tr *ngIf="index.fees<=10000">
+                <td class="bg-success border border-black text-center" HighLight>{{index.id}}</td>
+            <td class="bg-success border border-black text-center" HighLight>{{index.name}}</td>
+            <td class="bg-success border border-black text-center" HighLight>{{index.duration}}</td>
+            <td class="bg-success border border-black text-center" HighLight>{{index.startDate}}</td>
+            <td class="bg-success border border-black text-center" HighLight>{{index.endDate}}</td>
+            <td class="bg-success border border-black text-center" HighLight>{{index.description}}</td>
+            <td class="bg-success border border-black text-center" HighLight>{{index.fees}}</td>
+            <td class="bg-success border border-black text-center">
+              <button class="btn btn-warning">Edit</button>
+              <button class="btn btn-danger mx-2">Delete</button>
+            </td>
+              </tr>
+
+              <tr *ngIf="index.fees>10000 && index.fees<=25000">
+                <td class="bg-warning border border-black text-center">{{index.id}}</td>
+            <td class="bg-warning border border-black text-center">{{index.name}}</td>
+            <td class="bg-warning border border-black text-center">{{index.duration}}</td>
+            <td class="bg-warning border border-black text-center">{{index.startDate}}</td>
+            <td class="bg-warning border border-black text-center">{{index.endDate}}</td>
+            <td class="bg-warning border border-black text-center">{{index.description}}</td>
+            <td class="bg-warning border border-black text-center">{{index.fees}}</td>
+            <td class="bg-warning border border-black text-center">
+              <button class="btn btn-warning">Edit</button>
+              <button class="btn btn-danger mx-2">Delete</button>
+            </td>
+              </tr>
+
+              <tr *ngIf="index.fees>25000">
+                <td class="bg-danger border border-black text-center">{{index.id}}</td>
+            <td class="bg-danger border border-black text-center">{{index.name}}</td>
+            <td class="bg-danger border border-black text-center">{{index.duration}}</td>
+            <td class="bg-danger border border-black text-center">{{index.startDate}}</td>
+            <td class="bg-danger border border-black text-center">{{index.endDate}}</td>
+            <td class="bg-danger border border-black text-center">{{index.description}}</td>
+            <td class="bg-danger border border-black text-center">{{index.fees}}</td>
+            <td class="bg-danger border border-black text-center">
+              <button class="btn btn-warning">Edit</button>
+              <button class="btn btn-danger mx-2">Delete</button>
+            </td>
+              </tr>
+            }
+
+    </tbody>
+</table>
+</div>

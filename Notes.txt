@@ -1530,3 +1530,48 @@ Types of Directives:
             iv. @Switch
             v. @case
             vi. @default
+
+    3. Attribute Directives:
+    ----------------------------
+
+        2. [ngClass]:
+            Syntax:
+
+
+
+        difference b/w ngClass and ngStyle:
+        ----------------------------------
+
+
+        Applynthe css classes using 
+
+    Custom Directives:
+    --------------------
+        1. @Directive()    -> defines the custom directive
+        2. selector        -> Identifies where the directive is applied
+        3. ElementRef      -> provides access to the host DOM elements
+        4. Render2         -> provudes mothods to manipulate DOM elements
+        5. @HostLister()   -> Listens to host element events
+        6. @HostBinding()  -> bind values to host element properties
+
+        -> In Angular to generate directive use CLI command
+              "ng g d directiveName"
+
+
+Pipes:
+----------
+-> pipes are used to convert the data from one format to another format without changing original Data
+
+Types of pipes:
+---------------
+    1. CurrencyPipe
+    2. UppercasePipe
+    3. LowercasePipe
+    4. SlicePipe
+    5. DatePipe
+    6. JSONPipe
+    7. PercentagePipe
+    8. NumberPipe
+    9. TitlecasePipe
+
+-> In angular pipes are indicted with "|"

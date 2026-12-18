@@ -13,7 +13,7 @@ export const students:StudentType[]=
     "college": "ABC Engineering College",
     "profilePic": "https://i.pravatar.cc/300?img=11",
     "skills": "Java, Angular, HTML, CSS",
-    "result": "Pass"
+    "result": "hi"
   },
   {
     "id": 2,
@@ -39,7 +39,7 @@ export const students:StudentType[]=
     "college": "ABC Engineering College",
     "profilePic": "https://i.pravatar.cc/300?img=12",
     "skills": "JavaScript, React, Node.js",
-    "result": "Pass"
+    "result": ""
   },
   {
     "id": 4,

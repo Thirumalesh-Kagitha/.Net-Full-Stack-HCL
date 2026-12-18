@@ -1,0 +1,58 @@
+
+<div class="container">
+
+  <h2 class="text-primary">Welcome, Admin!</h2>
+
+  <div class="card bg-primary text-white my-4">
+    <div class="card-body">
+      <h4>Total Employees</h4>
+      <h1>{{ employees.length }}</h1>
+    </div>
+  </div>
+
+  <h3>Employee List</h3>
+
+  <table class="table table-bordered table-striped">
+
+    <thead class="table-dark">
+      <tr>
+        <th>ID</th>
+        <th>Name</th>
+        <th>Email</th>
+        <th>Department</th>
+        <th>Designation</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+
+    <tbody>
+
+      <tr *ngFor="let employee of employees">
+
+        <td>{{ employee.id }}</td>
+        <td>{{ employee.name }}</td>
+        <td>{{ employee.email }}</td>
+        <td>{{ employee.department }}</td>
+        <td>{{ employee.designation }}</td>
+
+        <td>
+          <button class="btn btn-success btn-sm me-1">
+            Add
+          </button>
+
+          <button class="btn btn-warning btn-sm me-1">
+            Edit
+          </button>
+
+          <button class="btn btn-danger btn-sm">
+            Delete
+          </button>
+        </td>
+
+      </tr>
+
+    </tbody>
+
+  </table>
+
+</div>

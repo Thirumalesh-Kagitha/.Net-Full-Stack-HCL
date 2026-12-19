@@ -1,0 +1,92 @@
+
+<div class="container my-5">
+
+  <h1 class="text-center fw-bold mb-4">
+    Movie Ticket Booking
+  </h1>
+
+  <p class="text-center text-muted mb-4">
+    Book your favourite movie tickets online!
+  </p>
+
+  <!-- Movie Filters -->
+  <div class="row mb-4">
+
+    <div class="col-md-6 mb-3">
+      <label class="form-label fw-bold">
+        Filter by Language
+      </label>
+
+      <select
+        class="form-select"
+        [value]="selectedLanguage"
+        (change)="selectedLanguage = $any($event.target).value">
+
+        <option *ngFor="let language of languages"
+                [value]="language">
+          {{ language }}
+        </option>
+
+      </select>
+    </div>
+
+    <div class="col-md-6 mb-3">
+      <label class="form-label fw-bold">
+        Filter by Status
+      </label>
+
+      <select
+        class="form-select"
+        [value]="selectedStatus"
+        (change)="selectedStatus = $any($event.target).value">
+
+        <option value="All">All Movies</option>
+        <option value="Now Showing">Now Showing</option>
+        <option value="Coming Soon">Coming Soon</option>
+        <option value="Housefull">Housefull</option>
+
+      </select>
+    </div>
+
+  </div>
+
+  <!-- Movie Cards -->
+  <div class="row g-4">
+
+    <div
+      class="col-sm-6 col-lg-4 col-xl-3"
+      *ngFor="let movie of filteredMovies">
+
+      <app-movie-card
+        [movie]="movie"
+        (bookTicket)="bookTicket($event)"
+        (selectMovie)="selectMovie($event)">
+      </app-movie-card>
+
+    </div>
+
+  </div>
+
+  <!-- No Movies Found -->
+  <div
+    *ngIf="filteredMovies.length === 0"
+    class="alert alert-warning text-center mt-4">
+
+    No Movies Found
+
+  </div>
+
+  <!-- Selected Movie JSON -->
+  <div *ngIf="selectedMovie" class="card mt-5">
+
+    <div class="card-header bg-dark text-white">
+      Selected Movie Information - JSON
+    </div>
+
+    <div class="card-body">
+      <pre>{{ selectedMovie | json }}</pre>
+    </div>
+
+  </div>
+
+</div>

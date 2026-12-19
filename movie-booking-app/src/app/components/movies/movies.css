@@ -1,0 +1,9 @@
+h1 {
+  color: #212529;
+}
+
+pre {
+  white-space: pre-wrap;
+  word-wrap: break-word;
+  font-size: 14px;
+}

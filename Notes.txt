@@ -1570,8 +1570,329 @@ Types of pipes:
     4. SlicePipe
     5. DatePipe
     6. JSONPipe
-    7. PercentagePipe
+    7. PercentagePipe   -> 50000|percentage:10
     8. NumberPipe
     9. TitlecasePipe
 
 -> In angular pipes are indicted with "|"
+
+custom Pipes:
+--------------
+    -> Any pipes are defined by user to convert data from one format to another format before display in HTML page with changing original data
+
+    Concepts:
+        1. @Pipe()         -> Decorator used to define a pipes
+        2. name            -> Name used in the HTML template
+        3. PipeTransform   -> Interface that defines the transform method
+        4. tansform()      -> Contains the data transformation logic
+        5. value           -> input receives from the template
+        6. standalone      -> allows the pipe to be imported directly
+
+    -> In Angular to generate PIPE using CLI command
+        "ng g p pipe-name"
+                or
+        "ng g pipe pipe-name"
+
+
+    HTTPClient Module:
+    ------------------
+
+        -> HTTPClient is an angular service used to communicate with backend API's using the HttpRequest methods
+        -> it is available in the angular in the "@angular/common/http" package
+        
+        HTTP Methods:
+        --------------
+            -> GET   -> Retrieve data
+            -> POST  -> Create new Data
+            -> PUT   -> Update existing data compoletely
+            -> PATCH -> 
+            -> DELETE
+
+        subscribe():
+        ------------
+         HTTPClient.get() method returns an observable. The subscribe() method initiates athe HTTP request and receives the Response 
+
+         Angular:
+
+                this.http.get<>(url).subscribe({
+                    next: (response) => { console.log(response);},
+                    error: (error) => { console.log(error);},
+                    complete: () => { console.log("Request Completed);}
+                });
+
+    Method          Purpose
+    -------         ----------
+    next()          Receives response data
+    error()         Handles request errors
+    complete()      Executes when the Observable completes successfully
+
+
+    Steps to get API data :
+
+        1. Configure HTTPClient
+
+                app.config.ts:
+
+                    import
+                     providers: [
+                            provideHttpClient()
+                     ]
+
+        2. Generate a component
+        3. Fetch API data
+
+
+
+Dependency Injection:
+---------------------
+     -> dependence injection (DI) is a design patter in which an object receives its required dependencies from an external source instead of creating instance(Object of the class)
+                         or
+     -> dependence injection is a design pattern used to utilize another class properties without creating instance of that class
+
+     -> IN angular the "Injector" is the responsible for creating or managing and supplying dependencies to the component , service, directive, pipes
+
+     without dependency injection:
+        user.ts:
+
+        export class users{
+            getDetails(){
+                return["return ]
+            }
+        }
+
+
+Why we need Dependence Injection ?:
+------------------------------------
+    -> Reduces the tight coupling b/w the classes
+    -> improve scode reusability
+    -> allow sharing services instance across Components
+    -> simplifies unit uniting and mocking 
+    -> improves code maintainability
+    -> manages dependency , creation and life cycle
+
+
+tight Coupling: 
+-------------
+    ->It means one class is highly dependent on another class implementations
+    ->Changes in one class may require changes in another class 
+
+    Ex: Without Dependence Injection
+        class EmailService{
+            sendMsg(){
+                console.log("email send successfully")
+            }
+        }
+        class Notification{
+            service=new EmailService();
+            notify(){
+                this.service.sendMsg()
+            }
+        }
+
+
+
+    class Message{
+        sendMsg(){
+        }
+    }
+
+    class TextMsg extends Message{
+        sendMsg(){
+                console.log("Text message")
+        }
+    }
+    class LocationMsg extends Message{
+        sendMsg(){
+                console.log("Text message")
+        }
+    }
+
+    class User{
+       constructor(private m:LocationMsg){}
+
+       m.sendMsg()
+    }
+
+
+
+@Injection()
+----------
+    ->It is an Angular decorator that enables a class to participate in Angular's dependency injection System
+
+
+Way to inject dependencies in Angular : 
+-------------------------------------
+    1. constructor 
+    2. using inject()    ->Modern angular approach , doesn't required constructor  
+
+
+    Data Binding:
+    ----------------
+        -> data binding in angular connects your typescript components state to your html template so that UI updates automatically when data changes 
+
+    Types of bindings:
+        1. Interpolation       -> {{expression}}
+        2. property binding    -> [property]="expression"  Ex: [ngClass]="{classNmae:isDisplay}" ;  in .ts  -> isDisplay = True
+        3. Event binding        -> (eventName)= "handler($event)"
+        4. two-way binding     ->[(ngModel)]="property"
+
+
+    one way data binding:
+    ---------------------
+        -> listens for user actions such as keystrokes or form submissions and runs a components method 
+    
+
+    two way data binding:
+    ----------------------
+        -> combines property binding ([]) and event binding(()) to keep form inputs and component variables synchronized simultaneously
+
+
+    Data Transfer(Props) b/w components:
+    ------------------------------------
+        1. parent to child data folw :
+            -> transfer data from parent component  to child component
+            -> To receives parent component data in child component we use 
+                    @Input() decorator is used to receive data from parent component to child component
+
+        2. child to parent data flow :
+            -> @Output decorator is used along with the EventEmitter to send data from a child to parent component
+
+        3. Parent accessing Child-> Parent using @ViewChild():
+                -> @ViewChild() is used to access the properties and methods of a child component dirctly from its parent component
+
+
+
+
+Forms :
+-------
+    -> forms are used to collect user information digitally
+    -> In angular there are two types of forms
+        1. template driven forms
+        2. reactive forms
+
+
+    1. Template Driven Forms:
+    ------------------------
+        -> Template Drivem forms are the forms where the form structure , binding and validation are primarily defined inside the HTML template
+        -> important concepts:
+            1. FormsModule
+            2. ngModel
+            3. ngForm
+            4. two-way data binding 
+            5. ngSubmit
+            6. form Validation
+
+        form control states:
+        --------------------
+            1. valid      -> input satisfies validation RouteLinkActive
+            2. invalid    -> input fails validation rules
+            3. touched    -> user focused and left the input
+            4. untouched  -> input has not been marked as touched
+            5. dirty      -> user modified the input value
+            6. pristine   -> user has not modified the value
+            7. pending    -> asynchronous validation using progress
+            8. disable    -> form control is disabled 
+            9. errors     -> contains validation errors
+
+
+
+
+Built reactive Form validators:
+--------------------------------
+    1. Validators.required              -> mandatory fields 
+    2. Validators.requiredTrue          -> checkbox must be checked
+    3. validators.email                 -> email format validation
+    4. validators.minLength(6)          -> minimum character length
+    5. validators.maxLength(6)          -> maximum  character length
+    6. validators.min(2)                -> minimum numeric number
+    7. validators.max(2)                -> maximum numeric number
+    8. validators.pattern()             -> regular expression validation
+    9. validators.nummValidator         -> always return no validation error
+
+
+
+
+
+C#(C sharp) :
+==================
+
+-> C# is a modern general-purpose, object oriented, strongly typed programming language developed by microsoft
+-> it is designed to build secure, scalable and high performance applications using .Net platforms
+
+-> it is introduced in the year 2003 but it developed in the year 2000 by microsoft
+-> we are using compiler to compile #C code "Roslyn"
+
+Features of C#:
+----------------
+    1. Object oriented
+    2. stronglu typed
+    3. cross platform 
+    4. Type safe
+    5. Exception handling
+    6. Automatic memory management
+    7. asynchronous programming
+    8. high performance
+    9. rich libraries
+
+Differences b/w C# and .Net :-
+------------------------------
+
+     C#                                                 >Net
+     ----------------------------
+     1. C# is the programming language                  1. >NET is the development platform
+                                                        2. provides an environment to build and execute C# applications
+     3. provides the syntaxes and langjage rules        3. provides runtime, libraries and .NET tools
+                                                             Ex CLR,Base class libraries
+     4. source file extension contains(.cs)             4. supports C#, F# and visualize basics
+
+
+
+
+
+     Command       Description
+dotnet --version    Display SDK version
+dotnet --info       Display environment information
+dotnet new list     Display available project templates
+dotnet new console  Create a console application
+dotnet new classlib Create a class library
+dotnet new webapi   Create a REST API application
+dotnet new mvc      Create an MVC application
+dotnet build        Compile the application
+dotnet run          Run the application
+dotnet clean        Remove build outputs
+dotnet restore      Restore project dependencies
+dotnet watch run    Run with automatic change detection
+dotnet test         Execute unit tests
+dotnet publish      Prepare application for deployment
+
+
+
+
+Java                        C#/.NET
+----------                 -------------
+Java                          C#
+JDK                           NET SDK
+JRE                           .NET Runtime
+JVM                           CLR
+Bytecode                      Intermediate Language (IL)
+.java                         .CS
+javac                         dotnet build (invokes the compiler)
+System.out.println()          Console.WriteLine()
+public static void main()     static void Main()
+Maven / Gradle                MSBuild
+Maven Central                 NuGet.org
+Spring Boot                   ASP.NET Core
+
+
+-> In java we are using Hibernete for orm-2
+-> in .NET entity
+
+
+Input/output methods :
+-----------------------
+    1. Console.write()         -> prints without a new line
+    2. Console.writeLine()     -> prints with new line
+    3. Console.readLine()      -> Reads a line of user input 
+    4. Console.read()          -> reads the next character as an integer
+    5. Console.ReadKey()       -> reads a keyboard key
+    6. Console.clear()         -> clear the console

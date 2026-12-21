@@ -19,10 +19,10 @@
         <tr [ngSwitch]="index.result">
           <ng-container *ngSwitchCase="'Pass'">
             <td class="bg-success-subtle border border-black text-center">{{index.id}}</td>
-            <td class="bg-success-subtle border border-black text-center">{{index.name}}</td>
-            <td class="bg-success-subtle border border-black text-center">{{index.email}}</td>
+            <td class="bg-success-subtle border border-black text-center">{{index.name|concat:" is":" a":" hero "}}</td>
+            <td class="bg-success-subtle border border-black text-center">{{index.email|hideEmail}}</td>
             <td class="bg-success-subtle border border-black text-center">{{index.rollNo}}</td>
-            <td class="bg-success-subtle border border-black text-center">{{index.phoneNo}}</td>
+            <td class="bg-success-subtle border border-black text-center">{{index.phoneNo|hideno}}</td>
             <td class="bg-success-subtle border border-black text-center">{{index.result}}</td>
             <td class="bg-success-subtle border border-black text-center">
               <button class="btn btn-warning">Edit</button>

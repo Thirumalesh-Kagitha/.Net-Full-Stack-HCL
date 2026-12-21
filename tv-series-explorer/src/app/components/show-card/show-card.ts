@@ -1,0 +1,28 @@
+import { Component, Input } from '@angular/core';
+import { RouterLink } from '@angular/router';
+
+import { Show } from '../../interfaces/show';
+import { RatingStatusPipe } from '../../pipes/rating-status-pipe';
+import { RuntimeFormatPipe } from '../../pipes/runtime-format-pipe';
+import { ShowStatusPipe } from '../../pipes/show-status-pipe';
+import { GenreFormatPipe } from '../../pipes/genre-format-pipe';
+
+
+@Component({
+  selector: 'app-show-card',
+  standalone: true,
+  imports: [
+    RouterLink,
+    RatingStatusPipe,
+    RuntimeFormatPipe,
+    GenreFormatPipe,
+    ShowStatusPipe
+  ],
+  templateUrl: './show-card.html',
+  styleUrl: './show-card.css'
+})
+export class ShowCard {
+
+  @Input() show!: Show;
+
+}

@@ -1,0 +1,15 @@
+.footer-section {
+  background-color: #212529;
+  color: white;
+  padding: 30px 0;
+  margin-top: 40px;
+}
+
+.footer-section a {
+  color: #ffc107;
+  text-decoration: none;
+}
+
+.footer-section a:hover {
+  text-decoration: underline;
+}

@@ -1,0 +1,10 @@
+@import 'bootstrap/dist/css/bootstrap.min.css';
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap');
+:root{--ink:#17243b;--muted:#68778d;--brand:#315efb;--soft:#f4f7fc}
+*{box-sizing:border-box}body{margin:0;background:#f7f9fd;color:var(--ink);font-family:'DM Sans',sans-serif}
+h1,h2,h3,h4,.navbar-brand{font-family:'Manrope',sans-serif}.container{max-width:1180px}
+.btn-primary{background:#315efb;border-color:#315efb}.btn-primary:hover{background:#244bd4;border-color:#244bd4}
+.form-label{font-weight:600;font-size:.92rem}.section-title{font-size:1.08rem;font-weight:800;margin-bottom:1rem;color:#1e2d48}
+.card{border:1px solid #e6ebf3;border-radius:16px;box-shadow:0 8px 24px rgba(25,45,85,.04)}
+.form-control,.form-select{min-height:44px;border-color:#dce3ee}.form-control:focus,.form-select:focus{border-color:#8ba4ff;box-shadow:0 0 0 .2rem rgba(49,94,251,.12)}
+.invalid-feedback{display:block}.muted{color:var(--muted)}.page-wrap{min-height:calc(100vh - 145px)}

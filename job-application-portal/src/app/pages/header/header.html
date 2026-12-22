@@ -1,0 +1,8 @@
+<nav class="navbar navbar-expand-lg navbar-dark portal-nav"><div class="container">
+<a class="navbar-brand fw-bold" routerLink="/home" (click)="closeMenu()">Career<span>Launch</span></a>
+<button class="navbar-toggler" type="button" (click)="toggleMenu()" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+<div class="collapse navbar-collapse" [class.show]="menuOpen"><div class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+<a class="nav-link" routerLink="/home" routerLinkActive="active" (click)="closeMenu()">Home</a>
+<a class="nav-link" routerLink="/apply" routerLinkActive="active" (click)="closeMenu()">Apply Now</a>
+<a class="nav-link" routerLink="/applications" routerLinkActive="active" (click)="closeMenu()">Applications</a>
+</div></div></div></nav>

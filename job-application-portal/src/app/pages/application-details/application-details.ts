@@ -1,0 +1,3 @@
+import { Component } from '@angular/core';import { CommonModule,DatePipe,DecimalPipe,TitleCasePipe } from '@angular/common';import { ActivatedRoute,RouterLink } from '@angular/router';import { ApplicationService } from '../../services/application.service';import { JobApplication } from '../../types/application-type';
+@Component({selector:'app-application-details',standalone:true,imports:[CommonModule,RouterLink,DatePipe,DecimalPipe,TitleCasePipe],templateUrl:'./application-details.html',styleUrl:'./application-details.css'})
+export class ApplicationDetails{application?:JobApplication;constructor(route:ActivatedRoute,service:ApplicationService){const id=Number(route.snapshot.paramMap.get('id'));this.application=service.getApplicationById(id);}}

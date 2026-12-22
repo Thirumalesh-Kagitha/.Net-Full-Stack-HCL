@@ -1,0 +1,14 @@
+<article class="appointment-item border rounded-3 p-3">
+  <div class="d-flex justify-content-between align-items-start gap-2 mb-2">
+    <div><div class="small text-secondary">Appointment #{{ appointment.id }}</div><h3 class="h6 fw-bold mb-1">{{ appointment.patientName }}</h3><div class="small text-secondary">{{ appointment.age }} years · {{ appointment.gender }}</div></div>
+    <span class="badge" [ngClass]="appointment.status === 'Confirmed' ? 'text-bg-success' : 'text-bg-danger'">{{ appointment.status }}</span>
+  </div>
+  <div class="row small gy-2">
+    <div class="col-sm-6"><strong>Doctor:</strong> {{ appointment.doctorName }}</div>
+    <div class="col-sm-6"><strong>Department:</strong> {{ appointment.department }}</div>
+    <div class="col-sm-6"><strong>Date:</strong> {{ appointment.appointmentDate }}</div>
+    <div class="col-sm-6"><strong>Time:</strong> {{ appointment.appointmentTime }}</div>
+    <div class="col-12"><strong>Reason:</strong> {{ appointment.reason }}</div>
+  </div>
+  <div class="text-end mt-3"><button class="btn btn-sm btn-outline-danger" type="button" [disabled]="appointment.status === 'Cancelled'" (click)="cancelAppointment()">Cancel Appointment</button></div>
+</article>

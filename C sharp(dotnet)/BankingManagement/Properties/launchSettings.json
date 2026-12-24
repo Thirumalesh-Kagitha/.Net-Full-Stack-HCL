@@ -1,0 +1,9 @@
+{
+  "profiles": {
+    "BankingManagement": {
+      "commandName": "Project",
+      "dotnetRunMessages": true,
+      "launchBrowser": false
+    }
+  }
+}

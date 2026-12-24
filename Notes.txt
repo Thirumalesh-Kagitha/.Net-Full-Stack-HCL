@@ -1896,3 +1896,411 @@ Input/output methods :
     4. Console.read()          -> reads the next character as an integer
     5. Console.ReadKey()       -> reads a keyboard key
     6. Console.clear()         -> clear the console
+    
+
+
+DataTypes(DT): 
+-----------
+    ->DataTypes represent the what type of data we storing on that variable 
+
+    In C# DT classified into 3 types: 
+    ---------------------------------
+        1. Value Types 
+                i. integer 
+                ii.floating-point 
+                iii.character 
+                iv.  struct/Enum
+                v. boolean
+
+        2. Reference Types 
+            i.string 
+            ii.object 
+            iii.Array 
+            iv. Class/interface Types 
+            v. Delegate 
+
+        3. Pointer Types 
+            i. int* 
+            ii. char*
+            iii. void* 
+            vi. function pointer 
+
+
+
+
+Variables in C#:
+----------------
+    ->Variable are the named memory location used to store data or values and it can change N number of times duration execution 
+
+    ->Types of Variables : 
+    ---------------------
+        1. Local variables
+        2. instance variables(non-static variables)
+                i. constant (const)
+                ii. readonly
+                iii. parameter 
+        3. static variables(class level)
+        
+        
+1. Local variables: 
+-------------------
+    ->Any variables which is declared inside the method is called as local variables 
+    ->the scope of the variable is within the method 
+    ->We can differentiate local variable static or not-static
+    ->We can not utilize local variables before declaration
+    ->local variables doesn't have default values 
+
+
+2. instance variables(non-static variables):
+--------------------------------------------
+    ->Any variables which is declared inside the class and outside the method without static keyword is called as a instance variables 
+    ->all instance variables having default values 
+    ->the scope of instance within the class or outside class through object
+    ->access instance variables 
+            i. non-static -> static         ->Object creation required
+            ii. non-static->non-static      ->Object creation not required
+
+    ->instance variable having multiple copies 
+    ->all instance variables stored in heap memory
+
+
+3. Static Variables(Class variables): 
+--------------------------------------
+    ->Any variables which is declared inside the class and outside the method with static keyword is called as a static variables 
+    ->all static variables having default values 
+    ->the scope of static within the class or outside class through ClassName
+    ->access static variables 
+            i. static -> static             ->access directly without object creation
+            ii. static->non-static          ->access directly without object creation
+    ->static variable is single  copies 
+    ->all static variables stored in static pool memory 
+    
+
+Note : 
+    ->instance variables or static variable can not assign or reassign values in next line once after declaration
+
+
+
+Conditional Statements(Control Flow Statements) : 
+-------------------------------------------------
+    ->Control flow statements  are used to control the order in which instruction are executed in a program bases on Condition and repetition 
+
+    Types: 
+        1. Decision-making Statements
+                i.  if 
+                ii. if else 
+                iii.else if
+                iv. nested if else 
+                v. switch 
+                    ->switch is the pattern matching based on the input particular case will get match , if non of the cases not matched means default statements will get execute
+
+                    required: 
+                        1. switch 
+                        2. case 
+                        3. break 
+                        4. default
+
+                vi. switch expression (.net 8+ version )
+                        ->This is introduced in C#8.0. 
+                        ->it returns a values based on matching pattern
+
+                        Syntax : 
+                            variable switch{
+                                pattern1 => result1,
+                                pattern2 => result2,
+                                pattern4 => result3,
+                                _ => defaultResult
+                            };
+
+        2. looping statements
+                ->loops are used to execute a block of code repeatedly until a Condition becomes false or iteration is completed 
+                1. for Loop 
+                2. while Loop 
+                3. do while 
+                4. foreach loop
+                    ->used to iterate through arrays , collection other enumerable objects without manually managing index 
+
+                
+        3. jumping Statements
+                1. break 
+                2. continue 
+
+Methods : 
+---------
+    ->Methods are block of Statements which will get execute when ever it is called 
+    ->methods are defined inside classes or struct in c# 
+    
+    Notes: 
+        ->Code reusability
+        ->Reduces code Duplication 
+        ->improve readability
+        ->easy testing and debugging
+
+Syntax: 
+    access-Specifiers   access-modifiers   returnType methodName(parameters){
+
+        return 
+    }  
+
+->We can swap access-Specifiers and access-modifiers
+Types: 
+    ->Static Methods            ----|
+    ->non-static Methods        ----|       concrete methods 
+    ->Abstract methods 
+
+
+Static Methods : 
+----------------
+    ->any Methods which is declared with "static" keyword
+    ->Static methods are associated with Class 
+
+
+Method with parameters : 
+------------------------
+    ->when ever we want to pass input to the method when we need to used method with parameter
+
+    1. parameters and arguments
+    2. pass by value(default) 
+    3. ref parameter
+    4. out parameter 
+            ->out keyword allows a method to assign a value to caller's variable.
+            ->it is commonly used to return additional results 
+            Syntax: 
+
+                returnType MethodName(parameter.. , out datatype result){
+                        result=initializeValue;
+                }
+
+                MethodName(arguments... , out datatype x)
+
+
+
+
+        static void display(out string name ){
+            name="Ravi";
+        }
+
+    display(out string n);
+    Console.WriteLine(n);
+
+                
+    5. in parameter
+        ->The in keyword passes a parameter by readonly Reference ,
+        the method cannot reassign the parameter
+        Syntax: 
+            returnType methodName(in dataType variableName,...){
+
+            }
+            methodName(in value)
+
+
+    6. named arguments
+        ->arguments  passed using parameter names instead of depending on their position
+
+        Ex:
+            void displayDetails(string name, string email, int age){
+                Console.WriteLine($"Name : {name} Email :{email} Age:{age}")
+            }
+            displayEmpDetails(age: 25, email: "sai@gmail.com", name: "sai kumar");
+            displayEmpDetails( email: "ravi@gmail.com",age: 35, name: "Ravi kumar");
+
+    7. params parameters 
+        ->allows a method to accept a variable number of arguments
+        Ex: 
+        
+            int Sum(params int[] arr)
+                {
+                    int sum = 0;
+                    foreach (int a in arr)
+                        {
+                            sum += a;
+                        }
+                    return sum;
+            }
+        int t1 = Sum(50, 'c');
+        int t2 = Sum(10, 80, 30);
+        int t3 = Sum(50, 60, 70, 90, 10);
+        Console.WriteLine(t1);
+        Console.WriteLine(t2);
+        Console.WriteLine(t3);
+
+
+
+    8. optional parameters
+    -> parameters that contains default values 
+    Ex: 
+
+
+
+
+Non-static Methods: 
+-------------------
+    ->Any methods which is declared without static keyword is called as Non-Static methods 
+    ->all Non-static are associated with class Object
+
+
+Method Overloading : 
+---------------------
+    ->developing a multiple methods with the same name but variation in the parameters list 
+    ->variation in the parameter List means : 
+        1. variation in over of parameters occurs 
+        2. variation in length of the parameters 
+        3. variation in parameter dataTypes 
+
+    ->we can Overload both static method and non-static method 
+    ->We can also Overload "main" method 
+
+
+
+
+Method OverRiding: 
+-------------------
+    ->developing a method in subclass with the same name and signature as in the superClass but different implementations in subclass
+    ->without Inheritance we can not achieve OverRiding 
+    ->not possible to overRide virtual static methods 
+
+    Keywords: 
+        1. virtual  ->super Class 
+        2. override ->sub Class 
+
+
+
+TypeCasting: 
+-------------
+    ->Converting one type of data to Another type of data 
+     Types: 
+        1. Implicit Type Casting/internal Type Casting 
+            ->Converting smaller datatype to any of its bigger data types
+            ->here compiler internally converts without data loss 
+
+        Ex: 
+
+            byte b=24;
+            int i=b;
+
+            char ch='A';
+            int ai=ch;
+
+
+        Ex: Non-Primitive type Casting (Up Casting)
+                ->Converting subclass object to Superclass Type is called a upCasting  
+
+            class Parent{}
+            class Child:Parent{}
+
+            Parent c1=new Child()
+
+
+        2. Explicit Type Casting/External Type Casting 
+            ->Converting larger dataType to any of its smaller datatype 
+            ->here compiler internally will not converts one type to another type  
+            ->here Data loss happens 
+
+            Ex: 
+                double d=5215.56;
+                int dNum=(int)d;
+
+                int a=100;
+                char ch1=(ch1) a;
+
+        Ex: Non-Primitive type Casting (down Casting)
+            ->Converting superclass object to subclass type is called as downCasting
+            ->without upCasting we can perform downCasting
+
+            class Parent{
+
+            }
+            class Child:Parent{
+
+            }
+
+            Parent p1=new Child();    //upCasting
+            Child c1=(Child) p1;
+
+
+
+
+ 23/12/2026:(afternoon)
+----------------------
+
+    Constructor:
+    ------------
+    constructor is the special member or special method of the class  used to initialize the variables
+    -> constructor will get invoke automatically when we create object.
+    Rules:
+    ------
+        1. constructor doesn't have returntype
+        2. constructordoesn't return any values
+
+    Types:
+    ------
+
+        1. default constructor             Automatically provided when no instance constructor is declared in a class
+        2. parameterless constructor       Explicitly declared without parameters
+        3. parameterized constructor       Accepts parameters
+        4. copy constructor                Initializes an object from another obje
+        5. static constructor              Initializes static data
+        6. private constructor             Restricts external object creation
+        7. primary constructor             Declares constructor parameters in the type declaration
+        
+
+
+    this keyword:
+    -------------
+        -> this keyword refers to the current instance of a class or a structure 
+        -> "this" is used to access current class instance variables or instance methods and invoke another contructors in the same class
+
+
+    Constructor chaining:
+    --------------------
+        -> calling one constructor to another constrctor in same class is a called as a constructor chaining
+
+
+    OOPS:
+    ------
+        -1. Class:
+        ----------
+            -> class is blue print or template to create a object
+
+            -> Object is an instance of a class that contains both state and behaviour
+            -> state means waht it can hold :all instance variables are state of the object
+            -> behaviour means how it behaviors : all instance methods/non-static methods are behavior of the object
+
+
+    Fields :
+    --------
+        -> Fields are variables declared directly inside a class or structure
+        
+        Types :
+        -------
+            1. instance Fields
+            2. static Fields
+            3. Readonly Fields
+            4. constant Fields
+
+        Properties:
+        -----------
+            -> properties provide controlled access to the data of a class using "get" and "set" accessors
+
+            Types:
+                1. Read-write      -> get; set;
+                2. Read-only       -> get;
+                3. Write-only      -> set accessors
+                4. Auto-implemented-> get;set;
+                5. Init-only       -> get; init;
+                6.computed         ->  =>expression
+
+
+    Access modifiers :
+    -------------------
+        -> Access modifiers define the accessibility or visibility pf class and their members
+
+        Types:                   same class  | derived class, same assembly |   other class, same assembly  |  Derived class, other assembly  |  other assembly
+        -----                    ----------    ----------------------------     ---------------------------    ------------------------------    ---------------
+        1. public                  yes                      yes                            yes 
+        2. private                 yes                      No                             No
+        3. protected               yes                      yes                            No
+        4. internal                yes                      yes                            yes 
+        5. protected internal      yes                      yes                            yes 
+        6. private protected       yes                      yes                            No
+
